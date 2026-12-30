@@ -1,5 +1,1 @@
-export default {
-    output: 'export',
-    basePath: process.env.PAGES_BASE_PATH || '',
-    devIndicators: false,
-}
+export default { output: 'export', basePath: process.env.PAGES_BASE_PATH || '', devIndicators: false }
