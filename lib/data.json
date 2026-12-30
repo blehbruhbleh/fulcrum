@@ -1,0 +1,449 @@
+{
+  "nav": [
+    "My Work",
+    "Processes",
+    "Review Studio",
+    "Business Context",
+    "Oversight"
+  ],
+  "tickets": [
+    {
+      "id": "PROC-1042",
+      "title": "Assess proposed supplier replacement",
+      "process": "Supplier replacement assessment",
+      "project": "Riverside Retrofit",
+      "due": "Today",
+      "status": "Review requested",
+      "scope": "mine",
+      "current": 3,
+      "summary": "Decide whether replacing Marston Controls with Elmbridge Systems improves total cost without adding risk.",
+      "steps": [
+        [
+          "Supplier change requested",
+          "Agent"
+        ],
+        [
+          "Assess alternatives",
+          "Agent"
+        ],
+        [
+          "Validate costs and obligations",
+          "Agent"
+        ],
+        [
+          "Review evidence and outputs",
+          "You"
+        ],
+        [
+          "Approve supplier change",
+          "You"
+        ]
+      ]
+    },
+    {
+      "id": "PROC-1046",
+      "title": "Resolve missing delivery confirmation",
+      "process": "Invoice discrepancy investigation",
+      "project": "Eastfield Depot",
+      "due": "Tomorrow",
+      "status": "In progress",
+      "scope": "mine",
+      "current": 1,
+      "summary": "Match the delivery receipt to the held invoice.",
+      "steps": [
+        [
+          "Invoice exception raised",
+          "Agent"
+        ],
+        [
+          "Request delivery proof",
+          "You"
+        ],
+        [
+          "Reconcile invoice",
+          "Agent"
+        ],
+        [
+          "Release payment",
+          "Finance"
+        ]
+      ]
+    },
+    {
+      "id": "PROC-1037",
+      "title": "Review electrical subcontractor renewal",
+      "process": "Contract obligation review",
+      "project": "Facilities portfolio",
+      "due": "8 Jan",
+      "status": "Waiting",
+      "scope": "team",
+      "current": 2,
+      "summary": "Confirm obligations before renewal.",
+      "steps": [
+        [
+          "Contract submitted",
+          "Team"
+        ],
+        [
+          "Extract obligations",
+          "Agent"
+        ],
+        [
+          "Legal review",
+          "Legal"
+        ],
+        [
+          "Sign renewal",
+          "Team"
+        ]
+      ]
+    },
+    {
+      "id": "PROC-1050",
+      "title": "Confirm materials substitution request",
+      "process": "Project variation assessment",
+      "project": "Riverside Retrofit",
+      "due": "12 Jan",
+      "status": "Review requested",
+      "scope": "agent",
+      "current": 1,
+      "summary": "Check cost and schedule impact of the substitute material.",
+      "steps": [
+        [
+          "Variation logged",
+          "Team"
+        ],
+        [
+          "Assess impact",
+          "Agent"
+        ],
+        [
+          "Approve variation",
+          "You"
+        ]
+      ]
+    }
+  ],
+  "processes": [
+    [
+      "Supplier replacement assessment",
+      "Procurement",
+      "Supplier change request",
+      3,
+      "v1.4"
+    ],
+    [
+      "Invoice discrepancy investigation",
+      "Finance",
+      "Invoice exception",
+      3,
+      "v2.1"
+    ],
+    [
+      "Contract obligation review",
+      "Legal",
+      "Contract submitted",
+      2,
+      "v1.2"
+    ],
+    [
+      "Project variation assessment",
+      "Operations",
+      "Variation logged",
+      4,
+      "v1.3"
+    ]
+  ],
+  "activity": [
+    [
+      "10:31 am",
+      "Finance requested a targeted revision"
+    ],
+    [
+      "10:21 am",
+      "Contract obligations verified"
+    ],
+    [
+      "9:18 am",
+      "Work item created"
+    ]
+  ],
+  "artifacts": {
+    "Supplier assessment": {
+      "fields": [
+        "Executive summary",
+        "Commercial impact",
+        "Recommendation"
+      ],
+      "versions": [
+        {
+          "by": "AI agent",
+          "at": "10:02 am",
+          "note": "Initial comparison",
+          "values": [
+            "Elmbridge Systems offers £42,000 in annual savings.",
+            "Payback is 4 months.",
+            "Proceed with replacement."
+          ]
+        },
+        {
+          "by": "AI agent",
+          "at": "10:42 am",
+          "note": "Termination charge included",
+          "values": [
+            "Elmbridge Systems offers £42,000 in annual savings.",
+            "With the £10,500 termination charge, payback is 7 months.",
+            "Proceed with replacement."
+          ]
+        }
+      ],
+      "suggestion": {
+        "field": 2,
+        "value": "Proceed subject to commercial approval and a confirmed transition schedule. Do not change supplier records before approval.",
+        "reply": "I tightened the recommendation so it states the approval condition.",
+        "source": "Marston supply agreement"
+      },
+      "prompts": [
+        "Tighten the recommendation"
+      ]
+    },
+    "Financial model": {
+      "fields": [
+        "Annual savings (£)",
+        "Transition cost (£)",
+        "Termination charge (£)"
+      ],
+      "versions": [
+        {
+          "by": "AI agent",
+          "at": "10:02 am",
+          "note": "Initial model",
+          "values": [
+            "42000",
+            "14000",
+            "10500"
+          ]
+        }
+      ],
+      "suggestion": {
+        "field": 1,
+        "value": "15500",
+        "reply": "I added a £1,500 handover contingency to the transition cost. Please confirm the assumption.",
+        "source": "Purchase and cost records"
+      },
+      "prompts": [
+        "Add a handover contingency"
+      ]
+    },
+    "Supplier change": {
+      "fields": [
+        "New supplier",
+        "Effective date",
+        "Contract status"
+      ],
+      "versions": [
+        {
+          "by": "AI agent",
+          "at": "10:45 am",
+          "note": "Proposal drafted",
+          "values": [
+            "Elmbridge Systems",
+            "18 Jan 2027",
+            "Transition pending"
+          ]
+        }
+      ],
+      "suggestion": {
+        "field": 1,
+        "value": "1 Feb 2027",
+        "reply": "I moved the date to allow for the project team handover.",
+        "source": "Riverside programme tracker"
+      },
+      "prompts": [
+        "Allow time for handover"
+      ]
+    }
+  },
+  "sources": [
+    [
+      "Marston supply agreement",
+      "Contract, clause 12.4, page 18",
+      "A termination charge of £10,500 applies where the agreement is ended before the renewal date.",
+      "Supplier assessment, Financial model",
+      "today, 10:21 am"
+    ],
+    [
+      "Elmbridge Systems quotation",
+      "Supplier proposal",
+      "Estimated £42,000 in annual recurring savings.",
+      "Supplier assessment, Financial model",
+      "today, 9:40 am"
+    ],
+    [
+      "Riverside programme tracker",
+      "Project system",
+      "Delivery dependencies and the procurement decision deadline.",
+      "Supplier change",
+      "today, 9:18 am"
+    ],
+    [
+      "Purchase and cost records",
+      "Finance ERP",
+      "Supplier IDs, categories and cost history.",
+      "Financial model",
+      "today, 10:02 am"
+    ]
+  ],
+  "records": [
+    [
+      "Elmbridge Systems",
+      "Proposed supplier",
+      "Would replace Marston Controls on Riverside Retrofit",
+      "Elmbridge Systems quotation"
+    ],
+    [
+      "Marston Controls",
+      "Current supplier",
+      "Party to the Marston supply agreement",
+      "Marston supply agreement"
+    ],
+    [
+      "Riverside Retrofit",
+      "Project",
+      "Elmbridge Systems is the proposed supplier",
+      "Riverside programme tracker"
+    ],
+    [
+      "Marston supply agreement",
+      "Contract",
+      "Applies to Riverside Retrofit",
+      "Marston supply agreement"
+    ]
+  ],
+  "stats": [
+    [
+      "Active work",
+      28,
+      "+3 since yesterday"
+    ],
+    [
+      "With agents",
+      14,
+      "50% of active work"
+    ],
+    [
+      "Awaiting review",
+      8,
+      "3 due today"
+    ],
+    [
+      "Completed, last 7 days",
+      47,
+      "+9% vs previous week"
+    ]
+  ],
+  "attention": [
+    [
+      "Supplier change awaiting approval",
+      "PROC-1042",
+      "High"
+    ],
+    [
+      "Missing goods receipt evidence",
+      "PROC-1046",
+      "Medium"
+    ]
+  ],
+  "health": [
+    [
+      "Supplier replacement",
+      "Procurement",
+      7,
+      1,
+      1
+    ],
+    [
+      "Invoice reconciliation",
+      "Finance",
+      11,
+      3,
+      1
+    ],
+    [
+      "Contract obligation review",
+      "Legal",
+      4,
+      2,
+      0
+    ],
+    [
+      "Project variation assessment",
+      "Operations",
+      6,
+      2,
+      1
+    ]
+  ],
+  "trend": [
+    [
+      "Thu",
+      9
+    ],
+    [
+      "Fri",
+      8
+    ],
+    [
+      "Sat",
+      3
+    ],
+    [
+      "Sun",
+      2
+    ],
+    [
+      "Mon",
+      8
+    ],
+    [
+      "Tue",
+      8
+    ],
+    [
+      "Wed",
+      9
+    ]
+  ],
+  "owners": [
+    [
+      "Agent execution",
+      14,
+      "#0f766e"
+    ],
+    [
+      "Human work",
+      6,
+      "#5eead4"
+    ],
+    [
+      "Awaiting review",
+      8,
+      "#f59e0b"
+    ]
+  ],
+  "impact": [
+    [
+      "31 of 47",
+      "tasks completed by agents"
+    ],
+    [
+      "86%",
+      "of agent suggestions accepted"
+    ]
+  ],
+  "user": {
+    "name": "Frank",
+    "role": "Procurement Manager",
+    "initials": "F"
+  }
+}
